@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.ipynb_checkpoints/
+day2_1225/data/
+day2_1225/iiif/
+day2_1225/*.html
+server.log
+.DS_Store

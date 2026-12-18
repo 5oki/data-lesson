@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "MS-CEINTL.vscode-language-pack-ja",
+    "mechatroner.rainbow-csv",
+    "oderwat.indent-rainbow",
+    "ritwickdey.LiveServer",
+    "ms-python.python",
+    "ms-toolsai.jupyter"
+  ]
+}
