@@ -3,7 +3,7 @@
 
 name = "図書館情報技術論"      # str（文字列）
 day = 18                       # int（整数）
-minutes = 100.0                # float（小数）
+minutes = 90.0                # float（小数）
 is_hands_on = True             # bool（真偽値）
 
 print("こんにちは、" + name + "！")
