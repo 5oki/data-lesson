@@ -1,0 +1,117 @@
+/* ★やってみよう②: --main-color の色（カラーコード）を変えて保存し、ページの見た目を確認 */
+:root {
+    --main-color: #D63A5F;
+    --bg-color: #f2f4f7;
+    --text-color: #1a1a1a;
+}
+
+body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    line-height: 1.7;
+}
+
+header {
+    background-color: var(--main-color);
+    color: white;
+    padding: 24px 16px;
+    text-align: center;
+}
+
+header h1 { margin: 0 0 4px; }
+header p { margin: 0; font-size: 14px; }
+
+main {
+    max-width: 860px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+form {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+input[type="text"] {
+    flex: 1;
+    min-width: 180px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: var(--main-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover { opacity: 0.85; }
+
+#status { color: #595959; min-height: 1.7em; }
+
+.card {
+    display: flex;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+    width: 200px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 4px;
+    background: #e3e3e3;
+}
+
+.card h2 { margin-top: 0; }
+
+.card table { border-collapse: collapse; }
+.card th { text-align: left; padding: 4px 16px 4px 0; color: #595959; font-weight: normal; white-space: nowrap; vertical-align: top; }
+.card td { padding: 4px 0; word-break: break-all; }
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+}
+
+.gallery a {
+    display: block;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.gallery img { width: 100%; height: 150px; object-fit: cover; display: block; background: #e3e3e3; }
+.gallery span { display: block; padding: 6px 8px; }
+
+details { margin-top: 24px; }
+pre { background: #1a1a1a; color: #f2f2f2; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 12px; }
+
+footer { text-align: center; font-size: 12px; color: #595959; padding: 24px 16px; }
+
+@media (max-width: 600px) {
+    .card { flex-direction: column; }
+    .card img { width: 100%; }
+}

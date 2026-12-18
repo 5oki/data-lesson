@@ -1,0 +1,8 @@
+pandas>=2.2
+plotly
+nbformat
+ipykernel
+pygwalker
+requests
+matplotlib
+japanize-matplotlib

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- ★やってみよう①: 下のタイトルを自分の好きな名前に変えて保存し、ブラウザのタブを確認 -->
+    <title>LOD 人物カード</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>LOD 人物カード</h1>
+        <p>名前を入力すると、Wikidata とジャパンサーチ（どちらも LOD）からデータを取得して表示します。</p>
+    </header>
+
+    <main>
+        <!-- 入力フォーム（以前のサーバ構築ハンズオンのフォームと同じ部品です） -->
+        <form id="searchForm">
+            <label for="personName">人物名（日本語）</label>
+            <input type="text" id="personName" value="葛飾北斎" required>
+            <button type="submit">調べる</button>
+        </form>
+
+        <p id="status"></p>
+
+        <!-- Wikidata の結果を入れる場所（中身は script.js がつくります） -->
+        <section id="card" class="card" hidden></section>
+
+        <!-- ジャパンサーチの結果を入れる場所 -->
+        <section id="worksSection" hidden>
+            <h2>ジャパンサーチの関連資料</h2>
+            <div id="works" class="gallery"></div>
+        </section>
+
+        <!-- 実際に送った SPARQL を表示する場所 -->
+        <details>
+            <summary>送信した SPARQL を見る</summary>
+            <pre id="queryView"></pre>
+        </details>
+    </main>
+
+    <footer>
+        データ出典：<a href="https://www.wikidata.org/" target="_blank">Wikidata</a>（CC0）／
+        <a href="https://jpsearch.go.jp/" target="_blank">ジャパンサーチ</a>（各資料の二次利用条件は提供元の表示に従ってください）
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
